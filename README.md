@@ -2,7 +2,7 @@
 
 A magazine about ordinary things, printed in cyan, magenta and yellow, and the newsroom where it is written.
 
-**Live:** https://LIVE
+**Live:** https://broadsheet-eta.vercel.app
 
 ## What it does
 
