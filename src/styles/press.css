@@ -38,7 +38,7 @@
   display: flex;
   justify-content: space-between;
   /* As wide as the page, whatever the page. */
-  font-size: 14.6vw;
+  font-size: 13.5vw;
 }
 
 .masthead > span > span {
