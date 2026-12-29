@@ -1,0 +1,20 @@
+import type { Lang } from '@/lib/lang';
+import { languageOf } from '@/server/words';
+
+export async function SiteFooter({ lang }: { lang: Lang }) {
+  const { t } = await languageOf(Promise.resolve({ lang }));
+  return (
+    <footer className="mt-auto border-t border-fg">
+      <div aria-hidden="true" className="grid h-3 grid-cols-4">
+        <span className="bg-[#00aeef]" />
+        <span className="bg-[#ec008c]" />
+        <span className="bg-[#ffe600]" />
+        <span className="bg-[#101010]" />
+      </div>
+      <div className="mx-auto flex max-w-7xl flex-wrap items-baseline justify-between gap-6 px-4 py-10 sm:px-6">
+        <p className="max-w-xl font-display text-2xl font-extrabold text-balance">{t('footer.last')}</p>
+        <p className="max-w-sm text-fg-muted">{t('footer.sample')}</p>
+      </div>
+    </footer>
+  );
+}

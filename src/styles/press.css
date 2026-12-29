@@ -1,0 +1,148 @@
+/* Four inks. They mix by lying over each other, the way they do on paper, so a print always lies on white. */
+.print {
+  background: #fff;
+  isolation: isolate;
+}
+
+.plate {
+  mix-blend-mode: multiply;
+  transform-origin: center;
+  transition: transform 0.5s cubic-bezier(0.2, 0.8, 0.2, 1);
+}
+
+.group:hover .plate-0,
+.group:focus-visible .plate-0 {
+  transform: translate(-7px, -5px) rotate(-2deg);
+}
+
+.group:hover .plate-1,
+.group:focus-visible .plate-1 {
+  transform: translate(8px, -2px) rotate(1.5deg);
+}
+
+.group:hover .plate-2,
+.group:focus-visible .plate-2 {
+  transform: translate(-1px, 9px);
+}
+
+.masthead {
+  overflow: hidden;
+  padding-top: 0.75rem;
+  line-height: 0.82;
+  font-weight: 900;
+  text-transform: uppercase;
+  user-select: none;
+}
+
+.masthead > span {
+  display: flex;
+  justify-content: space-between;
+  /* As wide as the page, whatever the page. */
+  font-size: 14.6vw;
+}
+
+.masthead > span > span {
+  --near: 0.5;
+  font-variation-settings: 'wdth' calc(62 + var(--near) * 62);
+  transition: font-variation-settings 0.25s ease-out;
+}
+
+[dir='rtl'] .masthead > span {
+  justify-content: center;
+  font-size: 19vw;
+  line-height: 1.1;
+}
+
+@media (width >= 80rem) {
+  .masthead > span {
+    font-size: 11.6rem;
+  }
+
+  [dir='rtl'] .masthead > span {
+    font-size: 14rem;
+  }
+}
+
+.font-display {
+  font-stretch: 88%;
+}
+
+.story > p {
+  font-size: 1.1875rem;
+  line-height: 1.7;
+  text-wrap: pretty;
+}
+
+[dir='rtl'] .story > p {
+  line-height: 2;
+}
+
+.story > * + * {
+  margin-top: 1.5rem;
+}
+
+.story > h2 {
+  margin-top: 3rem;
+}
+
+/* How much of the story has been read, in ink along the top. */
+.read-line {
+  position: fixed;
+  inset-inline: 0;
+  top: 0;
+  z-index: 40;
+  height: 0.375rem;
+  background: linear-gradient(90deg, #00aeef, #ec008c 50%, #ffe600);
+  transform: scaleX(0);
+  transform-origin: left;
+}
+
+[dir='rtl'] .read-line {
+  transform-origin: right;
+}
+
+@supports (animation-timeline: scroll()) {
+  .read-line {
+    animation: read linear;
+    animation-timeline: scroll();
+  }
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  .masthead > span > span {
+    animation: press 0.6s cubic-bezier(0.2, 0.8, 0.2, 1) backwards;
+    animation-delay: calc(var(--n) * 45ms);
+  }
+
+  /* The plates come down one after the other. */
+  .is-fresh .plate {
+    animation: plate 0.7s cubic-bezier(0.2, 0.8, 0.2, 1) backwards;
+  }
+
+  .is-fresh .plate-1 {
+    animation-delay: 0.2s;
+  }
+
+  .is-fresh .plate-2 {
+    animation-delay: 0.4s;
+  }
+}
+
+@keyframes read {
+  to {
+    transform: none;
+  }
+}
+
+@keyframes press {
+  from {
+    transform: translateY(100%);
+  }
+}
+
+@keyframes plate {
+  from {
+    transform: scale(1.25) rotate(8deg);
+    opacity: 0;
+  }
+}

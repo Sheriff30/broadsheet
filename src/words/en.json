@@ -1,0 +1,164 @@
+{
+  "site": {
+    "name": "Broadsheet",
+    "description": "A magazine about ordinary things, printed in four inks.",
+    "skip": "Skip to content",
+    "toLight": "Use the light theme",
+    "toDark": "Use the dark theme",
+    "menu": "Menu",
+    "main": "Main menu"
+  },
+  "common": {
+    "close": "Close",
+    "cancel": "Cancel",
+    "retry": "Try again",
+    "save": "Save"
+  },
+  "account": {
+    "open": "{name}’s account",
+    "guest": "Guest",
+    "signOut": "Sign out",
+    "kept": "Kept stories",
+    "desk": "My desk"
+  },
+  "auth": {
+    "name": "Your name",
+    "email": "Email",
+    "password": "Password",
+    "login": {
+      "title": "Sign in",
+      "text": "Welcome back.",
+      "forgot": "Forgot your password?",
+      "new": "New here?"
+    },
+    "signUp": {
+      "title": "Create an account",
+      "text": "It takes a minute.",
+      "hint": "At least 8 characters.",
+      "submit": "Create the account",
+      "have": "Already have an account?",
+      "confirm": "Check your email for a link to confirm your account."
+    },
+    "forgot": {
+      "title": "Reset your password",
+      "text": "Enter your email and we’ll send you a link to choose a new one.",
+      "submit": "Send the link",
+      "sent": "If there is an account with that address, a link is on its way.",
+      "back": "Back to signing in"
+    },
+    "reset": {
+      "title": "Choose a new password",
+      "password": "New password",
+      "submit": "Save the password"
+    }
+  },
+  "errors": {
+    "required": "This can’t be empty.",
+    "email": "Enter a valid email address.",
+    "long": "That’s too long.",
+    "shortPassword": "Use at least 8 characters.",
+    "longPassword": "Use 72 characters at most.",
+    "weakPassword": "That password is too easy to guess. Try a longer one.",
+    "credentials": "The email or password is incorrect.",
+    "takenEmail": "There is already an account with this address.",
+    "expiredLink": "That link has expired or was already used. Ask for a new one.",
+    "connection": "That didn’t go through. Try again in a moment.",
+    "page": "Something went wrong",
+    "pageText": "It’s on our side. Try again in a moment.",
+    "toPrint": "This is needed before it can be printed.",
+    "printed": "It’s in the magazine, so it needs a headline, a standfirst and a story.",
+    "full": "Fifty stories is the most one desk can hold."
+  },
+  "notFound": {
+    "title": "Page not found",
+    "text": "It may have moved, or the address has a typo.",
+    "home": "Go home"
+  },
+  "nav": {
+    "kept": "Kept",
+    "desk": "Your desk"
+  },
+  "section": {
+    "home": "At home",
+    "table": "At the table",
+    "street": "On the street"
+  },
+  "sectionText": {
+    "home": "Chairs, keys and stairs: the things that know us best.",
+    "table": "Spoons, kettles, and who gets which.",
+    "street": "Doors, lamps and umbrellas, and the strangers who share them."
+  },
+  "art": {
+    "chair": "Chair",
+    "key": "Key",
+    "spoon": "Spoon",
+    "umbrella": "Umbrella",
+    "lamp": "Lamp",
+    "kettle": "Kettle",
+    "stairs": "Stairs",
+    "door": "Door"
+  },
+  "home": {
+    "title": "A magazine about ordinary things",
+    "what": "A magazine about ordinary things, printed in four inks"
+  },
+  "story": {
+    "yours": "Yours, seen by you only",
+    "minutes": "A minute | 1 minute | {count} minutes",
+    "keep": "Keep",
+    "kept": "Kept",
+    "next": "Turn the page",
+    "edit": "Edit"
+  },
+  "letters": {
+    "title": "Letters to the editor",
+    "body": "Write in",
+    "name": "Sign it",
+    "nameHint": "A first name and a place are plenty.",
+    "send": "Send the letter",
+    "done": "It’s on the editor’s desk.",
+    "waiting": "waiting for the editor",
+    "takeBack": "Take it back",
+    "gone": "Taken back."
+  },
+  "kept": {
+    "empty": "Nothing kept yet",
+    "emptyText": "Keep a story and it will wait here for a slow afternoon.",
+    "read": "Read something"
+  },
+  "desk": {
+    "heading": "Write about something you own",
+    "text": "There’s a desk free. Pick a thing, say something true about it, and print it in the magazine.",
+    "start": "Start a story",
+    "demo": "Sit at a desk that’s in use",
+    "sample": "A sample newsroom: what you print is seen by you only.",
+    "title": "Headline",
+    "standfirst": "Standfirst",
+    "standfirstHint": "The two lines under the headline that make someone stay.",
+    "byline": "By",
+    "section": "Section",
+    "art": "What it’s about",
+    "body": "The story",
+    "bodyHint": "An empty line starts a paragraph. ## before a heading, > before a quote.",
+    "print": "Print it",
+    "pull": "Take it out of the magazine",
+    "unsaved": "Not saved yet",
+    "isPrinted": "Printed",
+    "isDraft": "Draft",
+    "words": "no words | one word | {number} words",
+    "preview": "As it will be printed",
+    "noTitle": "No headline yet",
+    "see": "See it in the magazine",
+    "saved": "Saved.",
+    "printed": "Printed. It’s on the front page.",
+    "pulled": "Out of the magazine. It’s a draft again.",
+    "bin": "Throw it away",
+    "binTitle": "Throw this story away?",
+    "binText": "There’s no getting it back.",
+    "binYes": "Throw it away"
+  },
+  "footer": {
+    "last": "Look at the thing next to you. Somebody should write about it.",
+    "sample": "A sample magazine: the writers and their findings are invented."
+  }
+}
