@@ -15,6 +15,9 @@ export async function SiteFooter({ lang }: { lang: Lang }) {
         <p className="max-w-xl font-display text-2xl font-extrabold text-balance">{t('footer.last')}</p>
         <p className="max-w-sm text-fg-muted">{t('footer.sample')}</p>
       </div>
+      <p lang="en" dir="ltr" className="mx-auto max-w-7xl px-4 pb-6 text-center text-base">
+        Made with love by Sherif Fouad
+      </p>
     </footer>
   );
 }
